@@ -17,6 +17,15 @@ worker.update({employmentType : 'FULL_TIME'}).then(function(worker){
 });
 ```
 
+### worker.payStandards() 
+Get workers compensation pay standards
+Returns worker pay standards
+```javascript
+worker.payStandards().then(function(payStandards){
+  console.log(payStandards);
+});
+```
+
 ### worker.communications() 
 Get communications
 Returns an array of communications for a worker
