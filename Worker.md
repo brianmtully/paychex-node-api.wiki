@@ -86,28 +86,28 @@ worker.payRates(data).then(function(payRate){
 });
 ```
 
-### worker.communication(communicationId) 
-Get a communication by communicationId
-Returns a communication
+### worker.payRate(rateId) 
+Get a pay rate by rateId
+Returns a pay rate
 ```javascript
-worker.communication('XXXXXX').then(function(communication){
-  console.log(communication);
+worker.payRate('XXXXXX').then(function(payRate){
+  console.log(payRate);
 });
 ```
 
-### worker.communication(communicationId, update) 
-Update a communication
-Returns a communication
+### worker.payRate(rateId, update) 
+Update a pay rate
+Returns updated pay rate
 ```javascript
-worker.communication('XXXXXX',{}).then(function(communication){
-  console.log(communication);
+worker.payRate('XXXXXX',update).then(function(payRate){
+  console.log(payRate);
 });
 ```
 
-### worker.deleteCommunication(communicationId) 
-Delete a communication by communicationId
+### worker.deletePayRate(rateId) 
+Delete a pay rate by rateId
 ```javascript
-worker.deleteCommunication('XXXXXX').then(function(result){
+worker.deletePayRate('XXXXXX').then(function(result){
   console.log(result);
 });
 ```
