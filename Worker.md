@@ -34,7 +34,7 @@ worker.compensation().then(function(compensation){
 });
 ```
 
-##Communications
+## Communications
 ### worker.communications() 
 Get communications
 Returns an array of communications for a worker
@@ -79,7 +79,7 @@ worker.deleteCommunication('XXXXXX').then(function(result){
 });
 ```
 
-##Pay Rates
+## Pay Rates
 ### worker.payRates() 
 Get Workers compensation pay rates profile
 ```javascript
@@ -122,7 +122,7 @@ worker.deletePayRate('XXXXXX').then(function(result){
   console.log(result);
 });
 ```
-##Direct Deposits
+## Direct Deposits
 ### worker.directDeposits() 
 Get Workers direct deposits
 ```javascript
