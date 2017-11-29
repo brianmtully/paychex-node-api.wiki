@@ -177,6 +177,15 @@ worker.checks('XXXXXX').then(function(checks){
 
 ### worker.checks(payPeriodId, earnings) 
 Add a check to a worker
+earnings object :  
+* payHours: Will use the default hourly rate defined on the worker to apply the hours against.
+* payHours & payRate: Will allow you to define the monetary rate that the hours will be applied against.
+* payHours & payRateId: Will allow you to define which workers predefined pay rate the hours will be applied against.
+* payUnits: Will use the default hourly rate defined on the worker to apply the units against.
+* payUnits & payRate: Will allow you to define the monetary rate that the units will be applied against.
+* payUnits & payRateId: Will allow you to define which workers predefined pay rate the units will be applied against.
+* payAmount: Will allow you to define straight monetary amount.
+
 ```javascript
 worker.checks('XXXXX', earnings).then(function(check){
   console.log(check);
