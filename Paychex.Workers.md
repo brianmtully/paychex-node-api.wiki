@@ -34,3 +34,12 @@ Paychex.Workers.getByEmployeeId('companyId', 'employeeId').then(function(worker)
   console.log(worker);
 });
 ```
+
+### Paychex.Workers.update(workerId, update) 
+Update a worker
+Returns an instance of a [Worker](https://github.com/brianmtully/paychex-node-api/wiki/Worker)
+```javascript
+Paychex.Workers.update('XXXXXX', {sex : 'MALE'}).then(function(worker){
+  console.log(worker);
+});
+```
