@@ -26,6 +26,15 @@ worker.payStandards().then(function(payStandards){
 });
 ```
 
+### worker.compensation() 
+Get information about a workers compensation
+```javascript
+worker.compensation().then(function(compensation){
+  console.log(compensation);
+});
+```
+
+##Communications
 ### worker.communications() 
 Get communications
 Returns an array of communications for a worker
@@ -70,14 +79,7 @@ worker.deleteCommunication('XXXXXX').then(function(result){
 });
 ```
 
-### worker.compensation() 
-Get information about a workers compensation
-```javascript
-worker.compensation().then(function(compensation){
-  console.log(compensation);
-});
-```
-
+##Pay Rates
 ### worker.payRates() 
 Get Workers compensation pay rates profile
 ```javascript
@@ -120,7 +122,7 @@ worker.deletePayRate('XXXXXX').then(function(result){
   console.log(result);
 });
 ```
-
+##Direct Deposits
 ### worker.directDeposits() 
 Get Workers direct deposits
 ```javascript
