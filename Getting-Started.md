@@ -1,7 +1,9 @@
-`var Paychex = require('paychex-node-api');`
+```javascript
+var Paychex = require('paychex-node-api');
 
-`Paychex.init({
+Paychex.init({
       client_id: 'XXXXXXXXXX',
       client_secret: 'YYYYYYYYY',
       sandbox : true
-    });`
+    });
+```
