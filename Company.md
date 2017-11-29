@@ -8,3 +8,10 @@ Paychex.Companies.get('XXXXXX').then(function(comp){
 });
 ```
 
+### company.payPeriods() 
+Returns an array of pay periods for the company
+```javascript
+company.payPeriods().then(function(payPeriods){
+  console.log(payPeriods);
+});
+```
