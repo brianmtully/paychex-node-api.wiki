@@ -79,7 +79,7 @@ worker.payRates().then(function(payRates){
 
 ### worker.payRates(data) 
 Add a pay rate
-Returns he single newly added workers compensation rate.
+Returns the single newly added workers compensation rate.
 ```javascript
 worker.payRates(data).then(function(payRate){
   console.log(payRate);
@@ -108,6 +108,49 @@ worker.payRate('XXXXXX',update).then(function(payRate){
 Delete a pay rate by rateId
 ```javascript
 worker.deletePayRate('XXXXXX').then(function(result){
+  console.log(result);
+});
+```
+
+### worker.directDeposits() 
+Get Workers direct deposits
+```javascript
+worker.directDeposits().then(function(directDeposits){
+  console.log(directDeposits);
+});
+```
+
+### worker.directDeposits(data) 
+Add a direct deposit
+Returns the single newly added direct deposit.
+```javascript
+worker.directDeposits(data).then(function(directDeposit){
+  console.log(directDeposit);
+});
+```
+
+### worker.directDeposit(directDepositId) 
+Get a direct deposit by directDepositId
+Returns a direct deposit
+```javascript
+worker.directDeposit('XXXXXX').then(function(directDeposit){
+  console.log(directDeposit);
+});
+```
+
+### worker.directDeposit(directDepositId, update) 
+Update a direct deposit
+Returns updated direct deposit
+```javascript
+worker.directDeposit('XXXXXX',update).then(function(directDeposit){
+  console.log(directDeposit);
+});
+```
+
+### worker.deleteDirectDeposit(directDepositId) 
+Delete a direct deposit by directDepositId
+```javascript
+worker.deleteDirectDeposit('XXXXXX').then(function(result){
   console.log(result);
 });
 ```
