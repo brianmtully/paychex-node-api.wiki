@@ -8,7 +8,7 @@ Paychex.Workers.get('XXXXXX').then(function(w){
 });
 ```
 
-### company.communications() 
+### worker.communications() 
 Returns an array of communications for a worker
 ```javascript
 worker.communications().then(function(communications){
