@@ -39,7 +39,7 @@ Paychex.Workers.getByEmployeeId('companyId', 'employeeId').then(function(worker)
 Update a worker
 Returns an instance of a [Worker](https://github.com/brianmtully/paychex-node-api/wiki/Worker)
 ```javascript
-Paychex.Workers.update('XXXXXX', {sex : 'MALE'}).then(function(worker){
+Paychex.Workers.update('XXXXXX', {employmentType : 'FULL_TIME'}).then(function(worker){
   console.log(worker);
 });
 ```
