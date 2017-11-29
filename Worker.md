@@ -25,3 +25,21 @@ worker.communications().then(function(communications){
   console.log(communications);
 });
 ```
+
+### worker.communication(communicationId) 
+Get a communication by communicationId
+Returns a communication
+```javascript
+worker.communication('XXXXXX').then(function(communication){
+  console.log(communication);
+});
+```
+
+### worker.communication(communicationId, update) 
+Update a communication
+Returns a communication
+```javascript
+worker.communication('XXXXXX',{}).then(function(communication){
+  console.log(communication);
+});
+```
