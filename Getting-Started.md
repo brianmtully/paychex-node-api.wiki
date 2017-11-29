@@ -1,3 +1,5 @@
+### Init
+
 ```javascript
 var Paychex = require('paychex-node-api');
 
@@ -7,3 +9,4 @@ Paychex.init({
       sandbox : true
     });
 ```
+
