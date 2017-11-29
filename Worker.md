@@ -166,3 +166,36 @@ worker.deleteDirectDeposit('XXXXXX').then(function(result){
 });
 ```
 ## Checks
+
+### worker.checks(payPeriodId) 
+Get check(s) that are for a specific worker within a pay period that has not been processed
+```javascript
+worker.checks('XXXXXX').then(function(checks){
+  console.log(checks);
+});
+```
+
+### worker.checks(payPeriodId, earnings) 
+Add a check to a worker
+```javascript
+worker.checks('XXXXX', earnings).then(function(check){
+  console.log(check);
+});
+```
+
+### worker.check(checkId) 
+Get a check by checkId
+Returns a check
+```javascript
+worker.check('XXXXXX').then(function(check){
+  console.log(check);
+});
+```
+
+### worker.deleteCheck(checkId) 
+Delete a check by checkId
+```javascript
+worker.deleteCheck('XXXXXX').then(function(result){
+  console.log(result);
+});
+```
