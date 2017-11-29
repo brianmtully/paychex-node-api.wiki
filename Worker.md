@@ -68,3 +68,46 @@ worker.compensation().then(function(compensation){
   console.log(compensation);
 });
 ```
+
+### worker.payRates() 
+Get Workers compensation pay rates profile
+```javascript
+worker.payRates().then(function(payRates){
+  console.log(payRates);
+});
+```
+
+### worker.payRates(data) 
+Add a pay rate
+Returns he single newly added workers compensation rate.
+```javascript
+worker.payRates(data).then(function(payRate){
+  console.log(payRate);
+});
+```
+
+### worker.communication(communicationId) 
+Get a communication by communicationId
+Returns a communication
+```javascript
+worker.communication('XXXXXX').then(function(communication){
+  console.log(communication);
+});
+```
+
+### worker.communication(communicationId, update) 
+Update a communication
+Returns a communication
+```javascript
+worker.communication('XXXXXX',{}).then(function(communication){
+  console.log(communication);
+});
+```
+
+### worker.deleteCommunication(communicationId) 
+Delete a communication by communicationId
+```javascript
+worker.deleteCommunication('XXXXXX').then(function(result){
+  console.log(result);
+});
+```
