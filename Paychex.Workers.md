@@ -16,3 +16,12 @@ Paychex.Workers.list('XXXXX', {familyName : 'Jones'}).then(function(workers){
   console.log(workers);
 });
 ```
+
+### Paychex.Workers.get(workerId) 
+Get a worker by workerId  
+Returns an instance of a [Worker](https://github.com/brianmtully/paychex-node-api/wiki/Worker)
+```javascript
+Paychex.Workers.get('XXXXXX').then(function(worker){
+  console.log(worker);
+});
+```
