@@ -165,3 +165,4 @@ worker.deleteDirectDeposit('XXXXXX').then(function(result){
   console.log(result);
 });
 ```
+## Checks
