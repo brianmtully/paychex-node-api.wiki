@@ -52,3 +52,11 @@ worker.communication('XXXXXX',{}).then(function(communication){
   console.log(communication);
 });
 ```
+
+### worker.deleteCommunication(communicationId) 
+Delete a communication by communicationId
+```javascript
+worker.deleteCommunication('XXXXXX').then(function(result){
+  console.log(result);
+});
+```
