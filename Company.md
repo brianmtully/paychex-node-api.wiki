@@ -1,1 +1,10 @@
-### Company
+### First you must have a company object
+
+```
+var company;
+Paychex.Companies.get('XXXXXX').then(function(comp){
+  company = comp;
+  return company;
+});
+```
+
