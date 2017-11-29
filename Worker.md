@@ -8,6 +8,15 @@ Paychex.Workers.get('XXXXXX').then(function(w){
 });
 ```
 
+### worker.update(update) 
+Update a worker
+Returns the updated worker
+```javascript
+worker.update({employmentType : 'FULL_TIME'}).then(function(worker){
+  console.log(worker);
+});
+```
+
 ### worker.communications() 
 Get communications
 Returns an array of communications for a worker
