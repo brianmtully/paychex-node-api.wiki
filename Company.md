@@ -71,3 +71,22 @@ company.workStatus('XXXXXX').then(function(workStatus){
   console.log(workStatus);
 });
 ```
+
+### company.workers(query) 
+Returns an array of [Worker](https://github.com/brianmtully/paychex-node-api/wiki/Worker) objects for company
+```javascript
+company.workers().then(function(workers){
+  console.log(workers);
+});
+```
+Optional query parameters
+* givenName  
+* familyName  
+* legalLastFour
+* searchStartDate
+* searchEndDate
+```javascript
+company.workers({familyName : 'Jones'}).then(function(workers){
+  console.log(workers);
+});
+```
