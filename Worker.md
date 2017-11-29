@@ -60,3 +60,11 @@ worker.deleteCommunication('XXXXXX').then(function(result){
   console.log(result);
 });
 ```
+
+### worker.compensation() 
+Get information about a workers compensation
+```javascript
+worker.compensation().then(function(compensation){
+  console.log(compensation);
+});
+```
